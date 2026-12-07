@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960">
+  <rect width="800" height="960" fill="#eef4f7"/>
+  <circle cx="400" cy="395" r="172" fill="#dbeaf2"/>
+  <path d="M400 268c-71 0-129 58-129 129s58 129 129 129 129-58 129-129-58-129-129-129Zm0 28c56 0 101 45 101 101s-45 101-101 101-101-45-101-101 45-101 101-101Z" fill="#9dbbca"/>
+  <path d="M400 337c33 0 60 27 60 60s-27 60-60 60-60-27-60-60 27-60 60-60Z" fill="#9dbbca"/>
+  <text x="400" y="672" text-anchor="middle" fill="#243f50" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="5">CLOUDMART</text>
+  <text x="400" y="716" text-anchor="middle" fill="#6c8592" font-family="Arial,sans-serif" font-size="19" letter-spacing="2">A LITTLE SOMETHING GOOD</text>
+</svg>
